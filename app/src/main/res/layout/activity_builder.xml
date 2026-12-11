@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_cream"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Шапка -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="8dp">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_button_black"
+            android:contentDescription="Назад"
+            android:padding="11dp"
+            android:src="@drawable/ic_undo_2"
+            app:tint="@android:color/white" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:text="Создать образ"
+            android:textColor="@color/text_primary"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/btnRandom"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Случайный образ"
+            android:padding="12dp"
+            android:src="@drawable/ic_shuffle"
+            app:tint="@color/primary_black" />
+    </LinearLayout>
+
+    <!-- Список категорий (4 карточки) -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="36dp"
+        android:layout_marginBottom="12dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Карточка 1: ВЕРХ -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ВЕРХ"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvTopName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Футболки и худи"
+                    android:textColor="@color/primary_black"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:id="@+id/ivTopPrev"
+                        android:layout_width="0dp"
+                        android:layout_height="44dp"
+                        android:layout_weight="1"
+                        android:alpha="0.35"
+                        android:contentDescription="Предыдущий верх"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/ic_tshirt" />
+
+                    <ImageView
+                        android:id="@+id/ivTopCurrent"
+                        android:layout_width="0dp"
+                        android:layout_height="60dp"
+                        android:layout_weight="1"
+                        android:contentDescription="Текущий верх"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/ic_tshirt" />
+
+                    <ImageView
+                        android:id="@+id/ivTopNext"
+                        android:layout_width="0dp"
+                        android:layout_height="44dp"
+                        android:layout_weight="1"
+                        android:alpha="0.35"
+                        android:contentDescription="Следующий верх"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/ic_tshirt" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Карточка 2: НИЗ -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="НИЗ"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvBottomName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Джинсы и брюки"
+                    android:textColor="@color/primary_black"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:id="@+id/ivBottomPrev"
+                        android:layout_width="0dp"
+                        android:layout_height="44dp"
+                        android:layout_weight="1"
+                        android:alpha="0.35"
+                        android:contentDescription="Предыдущий низ"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/ic_pants" />
+
+                    <ImageView
+                        android:id="@+id/ivBottomCurrent"
+                        android:layout_width="0dp"
+                        android:layout_height="60dp"
+                        android:layout_weight="1"
+                        android:contentDescription="Текущий низ"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/ic_pants" />
+
+                    <ImageView
+                        android:id="@+id/ivBottomNext"
+                        android:layout_width="0dp"
+                        android:layout_height="44dp"
+                        android:layout_weight="1"
+                        android:alpha="0.35"
+                        android:contentDescription="Следующий низ"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/ic_pants" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Карточка 3: ОБУВЬ -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ОБУВЬ"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvShoesName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Ботинки и кеды"
+                    android:textColor="@color/primary_black"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:id="@+id/ivShoesPrev"
+                        android:layout_width="0dp"
+                        android:layout_height="44dp"
+                        android:layout_weight="1"
+                        android:alpha="0.35"
+                        android:contentDescription="Предыдущая обувь"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/ic_shoes" />
+
+                    <ImageView
+                        android:id="@+id/ivShoesCurrent"
+                        android:layout_width="0dp"
+                        android:layout_height="60dp"
+                        android:layout_weight="1"
+                        android:contentDescription="Текущая обувь"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/ic_shoes" />
+
+                    <ImageView
+                        android:id="@+id/ivShoesNext"
+                        android:layout_width="0dp"
+                        android:layout_height="44dp"
+                        android:layout_weight="1"
+                        android:alpha="0.35"
+                        android:contentDescription="Следующая обувь"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/ic_shoes" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Карточка 4: АКСЕССУАРЫ -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="АКСЕССУАРЫ"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvAccessoriesName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Кепки и шапки"
+                    android:textColor="@color/primary_black"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:id="@+id/ivAccessoriesPrev"
+                        android:layout_width="0dp"
+                        android:layout_height="44dp"
+                        android:layout_weight="1"
+                        android:alpha="0.35"
+                        android:contentDescription="Предыдущий аксессуар"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/ic_cap" />
+
+                    <ImageView
+                        android:id="@+id/ivAccessoriesCurrent"
+                        android:layout_width="0dp"
+                        android:layout_height="52dp"
+                        android:layout_weight="1"
+                        android:contentDescription="Текущий аксессуар"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/ic_cap" />
+
+                    <ImageView
+                        android:id="@+id/ivAccessoriesNext"
+                        android:layout_width="0dp"
+                        android:layout_height="44dp"
+                        android:layout_weight="1"
+                        android:alpha="0.35"
+                        android:contentDescription="Следующий аксессуар"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/ic_cap" />
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Нижняя панель действий -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="4dp">
+
+        <!-- Левая круглая кнопка с плюсом (Камера / Новая вещь) -->
+        <FrameLayout
+            android:id="@+id/btnAddPhoto"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_button_black">
+
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:layout_gravity="center"
+                android:contentDescription="Добавить вещь"
+                android:src="@drawable/ic_add"
+                app:tint="@android:color/white" />
+        </FrameLayout>
+
+        <!-- Центральная кнопка Сохранить образ -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnSaveOutfit"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginHorizontal="14dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_button_black"
+            android:text="Сохранить образ"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"
+            android:textSize="15sp" />
+
+        <!-- Правая круглая кнопка (Папка сохранённых образов) -->
+        <FrameLayout
+            android:id="@+id/btnSavedOutfits"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_button_black">
+
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:layout_gravity="center"
+                android:contentDescription="Сохранённые образы"
+                android:src="@drawable/ic_folder"
+                app:tint="@android:color/white" />
+        </FrameLayout>
+
+    </LinearLayout>
+</LinearLayout>
